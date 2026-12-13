@@ -82,6 +82,3 @@ TRUNCATE bronze.genres_movies;
 \COPY bronze.genres_movies (id, movie_id, genre_id) FROM 'genres_movies.csv' WITH (FORMAT CSV, HEADER TRUE)
 
 COMMIT;
-git add .
-git commit -m "Seminar 9: bronze layer"
-git push
